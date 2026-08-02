@@ -1,0 +1,2 @@
+The "requirements.txt" is a file that acts as a gatekeeper for dependencies and their modules. Which means that whenever the file
+is called, the code will be consistent, no matter who's writing it. 
