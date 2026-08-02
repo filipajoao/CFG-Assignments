@@ -1,0 +1,2 @@
+gitignore is a file that tells git which files or directories he should ignore. It's good when we're working with sensible informati, 
+so it's not kept in the repository, it's also good to prevent cluttering from happening, especially when sharing code with other people. 
