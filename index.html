@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YOUchoose</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1> YOUchoose </h1>
+    <h2>Welcome to our dating app</h2>
+    <p id="date">I want someone...</p>
+    
+<label for="height">Height</label>
+<select id="height" onchange="myFunction()">
+  <option value="tall">Tall</option>
+  <option value="short">Short</option>
+</select>
+<br> <br> 
+
+
+<label for="age">Age</label>
+<select id="age">
+  <option value="young">20s-30s</option>
+  <option value="older">40s-50s</option>
+</select>
+<br> <br> 
+
+
+<label for="loc">Location</label>
+<select id="loc">
+  <option value="mcr">Manchester</option>
+  <option value="ldn">London </option>
+</select>
+
+<br> <br> 
+    <button onclick="myFunction()"  id="matchBtn">Find my match</button>
+
+
+<p id="match"></p>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
